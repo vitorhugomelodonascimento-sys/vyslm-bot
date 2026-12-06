@@ -1,6 +1,6 @@
-# 🤖 Takeshi Bot
+# 🤖 Developed by: @vtzn.rlk2
 
-![Takeshi Bot](./assets/images/takeshi-bot.png)
+![ V Y S L M ](./assets/images/takeshi-bot.png)
 
 [![Version](https://img.shields.io/badge/Vers%C3%A3o-9.0.0-blue)](https://github.com/guiireal/takeshi-bot)
 [![Tests](https://github.com/guiireal/takeshi-bot-private/actions/workflows/test.yml/badge.svg)](https://github.com/guiireal/takeshi-bot-private/actions/workflows/test.yml)
